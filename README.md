@@ -1,3 +1,8 @@
+## Anggota Kelompok 7
+1. Salsabilla Novita Rahma — 25031554081
+2. Retno Marlangen — 25031554206
+3. Lathifa Arinda Febriani — 25031554209
+
 # Sistem-Log-Audit-Kriptograsi-pada-Pencatatan-Transaksi_Kelompok-7
 
 Proyek ini membangun dan mengevaluasi prototipe log audit transaksi keuangan (studi kasus koperasi mahasiswa) yang tahan terhadap manipulasi (*tamper-evident*). Sistem ini menggabungkan *Hash Chain* (SHA-256), *Merkle Tree*, `HMAC-SHA256`, dan tanda tangan digital asimetris `Ed25519` untuk menjaga integritas, urutan, keaslian data, serta efisiensi verifikasi oleh auditor eksternal.
@@ -24,8 +29,3 @@ Proyek ini membangun dan mengevaluasi prototipe log audit transaksi keuangan (st
 | `algoritma_ttd` | `"ed25519"` |
 | `n_ukur_verifikasi` | `[1000, 10000]` |
 | `mode_uji_cepat` | `False` |
-
-## Anggota Kelompok 7
-1. Salsabilla Novita Rahma — 25031554081
-2. Retno Marlangen — 25031554206
-3. Lathifa Arinda Febriani — 25031554209
